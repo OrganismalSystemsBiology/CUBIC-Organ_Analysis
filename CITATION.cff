@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite the associated protocol and the original Cell paper."
+title: "ADVANCED CUBIC tissue clearing and imaging protocols for whole-body cell profiling"
+type: software
+authors:
+  - family-names: Yoshida
+    given-names: Shota Y.
+  - family-names: Matsumoto
+    given-names: Katsuhiko
+  - family-names: Kinoshita
+    given-names: Fukuaki L.
+  - family-names: Shigeta
+    given-names: Daichi
+  - family-names: Morii
+    given-names: Eiichi
+  - family-names: Ushiku
+    given-names: Tetsuo
+  - family-names: Ueda
+    given-names: Hiroki R.
+version: 0.1.0
+references:
+  - type: article
+    title: "Whole-organ and whole-body 3D atlases enable cellome-wide profiling"
+    authors:
+      - family-names: Yoshida
+        given-names: Shota Y.
+    journal: Cell
+    year: 2026
+    doi: 10.1016/j.cell.2025.12.057

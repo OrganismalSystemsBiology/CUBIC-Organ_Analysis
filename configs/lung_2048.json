@@ -1,0 +1,63 @@
+{
+  "param_dir": "configs/hdog",
+  "dst_basedir": "outputs/lung",
+  "src_basedir": {
+    "FW": "data/lung/FW",
+    "RV": "data/lung/RV"
+  },
+  "input_image_info": {
+    "width": 2048,
+    "height": 2048,
+    "#": "margin should be a positive integer(pixel)",
+    "left_margin": 124,
+    "top_margin": 124
+  },
+  "coordinate_info": {
+    "#": "origin of local coordinate = Affine_trasform(filename)",
+    "scale_x": 0.65,
+    "scale_y": 0.65,
+    "scale_z": 2.5
+  },
+  "merge_info": {
+    "boundary_fname": {
+      "FW_name": "00000400.bin",
+      "RV_name": "00000400.bin",
+      "FW_boundary": 400,
+      "RV_boundary": 400
+    },
+    "flip_rot": {
+      "FW": {
+        "stack_flipX": true,
+        "stack_flipY": true,
+        "merge_flipX": false,
+        "merge_flipY": true,
+        "rotCW": false,
+        "rotCCW": true
+      },
+      "RV": {
+        "stack_flipX": false,
+        "stack_flipY": true,
+        "merge_flipX": false,
+        "merge_flipY": true,
+        "rotCW": false,
+        "rotCCW": true
+      }
+    }
+  },
+  "bcg_intensity": 200,
+  "#": "xy_stitching< left_margin,top_margin",
+  "xy_stitching": {
+    "long_search": 50,
+    "short_search": 50,
+    "z_search": 25,
+    "reference_z_slices": 100
+  },
+  "FW_RV_stitching": {
+    "#": "must be int*zstep",
+    "stitching_scale": 5,
+    "wrong_FW_RV_stitch_stacks": []
+  },
+  "n_jobs": 2,
+  "load_cell_parameters": false,
+  "reconstruction_voxel_size_um": 50
+}

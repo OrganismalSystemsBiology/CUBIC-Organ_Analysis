@@ -1,0 +1,14 @@
+numpy
+scipy
+pandas
+opencv-python-headless
+joblib
+tifffile
+matplotlib
+nibabel
+antspyx
+SimpleITK
+notebook
+docopt
+scikit-image
+statsmodels

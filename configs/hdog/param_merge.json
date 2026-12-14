@@ -1,0 +1,39 @@
+{
+  "#": "3",
+  "HDoG_paramfile": {
+    "FW": "configs/hdog/param_FW.json",
+    "RV": "configs/hdog/param_RV.json"
+  },
+  "dst_basedir": "outputs/lung_hdog/scalemerged/",
+  "merge_info": {
+    "#": "as either string without extension or integer",
+    "boundary_fname": {
+      "FW": "00000160",
+      "RV": "00000160"
+    },
+    "use_at_boundary": "RV",
+    "flip_rot": {
+      "FW": {
+        "flipX": false,
+        "flipY": false,
+        "rotCW": false,
+        "rotCCW": true
+      },
+      "RV": {
+        "flipX": true,
+        "flipY": false,
+        "rotCW": false,
+        "rotCCW": true
+      }
+    }
+  },
+  "scale_info": {
+    "#": "should be divisible by scale_z",
+    "downscale_unit": 10,
+    "flip_rot": {
+      "flipX": false,
+      "flipY": true,
+      "flipZ": false
+    }
+  }
+}
