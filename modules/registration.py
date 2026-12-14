@@ -66,7 +66,9 @@ def transform_points(points_xyz_um, output_dir, ants_bin=None, chunk_size=100000
         src, dst = Path(tmp)/"moving.csv", Path(tmp)/"moved.csv"
         for start in range(0, len(points), chunk_size):
             block = points[start:start+chunk_size]
-            pd.DataFrame(block, columns=["x", "y", "z"]).to_csv(src, index=False)
+            frame = pd.DataFrame(block, columns=["x", "y", "z"])
+            frame["t"] = 0
+            frame.to_csv(src, index=False)
             subprocess.run([exe, "-d", "3", "-i", str(src), "-o", str(dst),
                             "-t", f"[{affine},1]", "-t", str(inverse)], check=True)
             moved = pd.read_csv(dst)[["x", "y", "z"]].to_numpy()

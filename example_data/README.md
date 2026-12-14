@@ -1,3 +1,5 @@
-# Example inputs
+# Example data
 
-Only `accuracy_template.csv` is included (synthetic counts). To execute other notebooks, supply your own microscopy images, probability maps, reference atlas data and coordinate tables. Example filenames are placeholders; see `docs/data_format.md`. Do not treat the synthetic accuracy values as manuscript results.
+`accuracy_template.csv` contains illustrative accuracy counts. `lung_demo/` contains the supplied experimental seg001 sample (1 million XYZ points in µm), density TIFF and orientation memo. See the demo notebook for spacing and orientation assumptions.
+
+Experimental demo data are subject to the proposed [data terms](../DATA_LICENSE.md). The reference density image has native 50 µm isotropic spacing.

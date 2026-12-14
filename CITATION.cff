@@ -17,6 +17,7 @@ authors:
     given-names: Tetsuo
   - family-names: Ueda
     given-names: Hiroki R.
+repository-code: https://github.com/OrganismalSystemsBiology/CUBIC-OrganAnalysis
 version: 0.1.0
 references:
   - type: article
